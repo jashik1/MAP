@@ -1,0 +1,86 @@
+import { $JsonElement } from "@package/com/google/gson";
+import { $Supplier_, $Function_, $Function } from "@package/java/util/function";
+import { $Registry } from "@package/net/minecraft/core";
+import { $Dynamic, $DataResult, $DynamicOps, $Codec_, $Codec } from "@package/com/mojang/serialization";
+import { $NamedMapCodec, $PairCodec, $NamedRecordCodec$Instance, $NamedRecordCodec$Mu, $UnboundedMapCodec } from "@package/fr/frinn/custommachinery/impl/codec";
+import { $IntStream, $DoubleStream, $LongStream } from "@package/java/util/stream";
+import { $Pair, $Either } from "@package/com/mojang/datafixers/util";
+import { $FriendlyByteBuf } from "@package/net/minecraft/network";
+import { $Number, $Enum, $Class } from "@package/java/lang";
+import { $List, $Map } from "@package/java/util";
+import { $ByteBuffer } from "@package/java/nio";
+import { $App } from "@package/com/mojang/datafixers/kinds";
+
+declare module "@package/fr/frinn/custommachinery/api/codec" {
+    export class $NamedCodec<A> {
+        static doubleRange(arg0: number, arg1: number): $NamedCodec<number>;
+        static unboundedMap<K, V>(arg0: $NamedCodec<K>, arg1: $NamedCodec<V>, arg2: string): $UnboundedMapCodec<K, V>;
+        static validateDoubleStreamSize(arg0: $DoubleStream, arg1: number): $DataResult<number[]>;
+        static of<A>(arg0: $Codec_<A>, arg1: string): $NamedCodec<A>;
+        static of<A>(arg0: $Codec_<A>): $NamedCodec<A>;
+        static list<A>(arg0: $NamedCodec<A>, arg1: string): $NamedCodec<$List<A>>;
+        static list<A>(arg0: $NamedCodec<A>): $NamedCodec<$List<A>>;
+        static record<O>(arg0: $Function_<$NamedRecordCodec$Instance<O>, $App<$NamedRecordCodec$Mu<O>, O>>, arg1: string): $NamedMapCodec<O>;
+        static unit<A>(arg0: A): $NamedCodec<A>;
+        static unit<A>(arg0: A, arg1: string): $NamedCodec<A>;
+        static unit<A>(arg0: $Supplier_<A>, arg1: string): $NamedCodec<A>;
+        static pair<F, S>(arg0: $NamedCodec<F>, arg1: $NamedCodec<S>): $PairCodec<F, S>;
+        static checkRange<N extends $Number>(arg0: N, arg1: N): $Function<N, $DataResult<N>>;
+        static lazy<A>(arg0: $Supplier_<$NamedCodec<A>>, arg1: string): $NamedCodec<A>;
+        static getJson<U>(arg0: $Dynamic<never>): $JsonElement;
+        static fromJson<T>(arg0: $Function_<$JsonElement, T>, arg1: $Function_<T, $JsonElement>, arg2: string): $NamedCodec<T>;
+        static enumMap<K extends $Enum<K>, V>(arg0: $Class<K>, arg1: $NamedCodec<V>, arg2: V, arg3: string): $NamedMapCodec<$Map<K, V>>;
+        static enumMap<K extends $Enum<K>, V>(arg0: $Class<K>, arg1: $NamedCodec<V>): $NamedMapCodec<$Map<K, V>>;
+        static enumMap<K extends $Enum<K>, V>(arg0: $Class<K>, arg1: $NamedCodec<V>, arg2: V): $NamedMapCodec<$Map<K, V>>;
+        static enumMap<K extends $Enum<K>, V>(arg0: $Class<K>, arg1: $NamedCodec<V>, arg2: string): $NamedMapCodec<$Map<K, V>>;
+        static enumCodec<E extends $Enum<E>>(arg0: $Class<E>): $NamedCodec<E>;
+        static enumCodec<E extends $Enum<E>>(arg0: $Class<E>, arg1: string): $NamedCodec<E>;
+        static registrar<A>(arg0: $Registry<A>): $NamedCodec<A>;
+        static longRange(arg0: number, arg1: number): $NamedCodec<number>;
+        static forcedList<A>(arg0: $NamedCodec<A>): $NamedCodec<$List<A>>;
+        static forcedList<A>(arg0: $NamedCodec<A>, arg1: string): $NamedCodec<$List<A>>;
+        static either<F, S>(arg0: $NamedCodec<F>, arg1: $NamedCodec<S>, arg2: string): $NamedCodec<$Either<F, S>>;
+        static either<F, S>(arg0: $NamedCodec<F>, arg1: $NamedCodec<S>): $NamedCodec<$Either<F, S>>;
+        static intRange(arg0: number, arg1: number): $NamedCodec<number>;
+        static floatRange(arg0: number, arg1: number): $NamedCodec<number>;
+        static FLOAT: $NamedCodec<number>;
+        static INT: $NamedCodec<number>;
+        static SHORT: $NamedCodec<number>;
+        static PASSTHROUGH: $NamedCodec<$Dynamic<never>>;
+        static BOOL: $NamedCodec<boolean>;
+        static BYTE_BUFFER: $NamedCodec<$ByteBuffer>;
+        static INT_STREAM: $NamedCodec<$IntStream>;
+        static DOUBLE_STREAM: $NamedCodec<$DoubleStream>;
+        static BYTE: $NamedCodec<number>;
+        static LONG_STREAM: $NamedCodec<$LongStream>;
+        static STRING: $NamedCodec<string>;
+        static DOUBLE: $NamedCodec<number>;
+        static LONG: $NamedCodec<number>;
+    }
+    export interface $NamedCodec<A> {
+        listOf(): $NamedCodec<$List<A>>;
+        listOf(arg0: string): $NamedCodec<$List<A>>;
+        comapFlatMap<S>(arg0: $Function_<A, $DataResult<S>>, arg1: $Function_<S, A>, arg2: string): $NamedCodec<S>;
+        encodeStart<T>(arg0: $DynamicOps<T>, arg1: A): $DataResult<T>;
+        flatComapMap<S>(arg0: $Function_<A, S>, arg1: $Function_<S, $DataResult<A>>, arg2: string): $NamedCodec<S>;
+        name(): string;
+        dispatch<E>(arg0: string, arg1: $Function_<E, A>, arg2: $Function_<A, $NamedCodec<E>>, arg3: string): $NamedMapCodec<E>;
+        dispatch<E>(arg0: $Function_<E, A>, arg1: $Function_<A, $NamedCodec<E>>, arg2: string): $NamedMapCodec<E>;
+        decode<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<$Pair<A, T>>;
+        encode<T>(arg0: $DynamicOps<T>, arg1: A, arg2: T): $DataResult<T>;
+        validate(arg0: $Function_<A, $DataResult<A>>): $NamedCodec<A>;
+        read<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<A>;
+        copy(arg0: A): A;
+        toNetwork(arg0: A, arg1: $FriendlyByteBuf): void;
+        optionalFieldOf(arg0: string): $NamedMapCodec<(A) | undefined>;
+        optionalFieldOf(arg0: string, arg1: $Supplier_<A>): $NamedMapCodec<A>;
+        optionalFieldOf(arg0: string, arg1: A): $NamedMapCodec<A>;
+        fromNetwork(arg0: $FriendlyByteBuf): A;
+        forcedListOf(arg0: string): $NamedCodec<$List<A>>;
+        forcedListOf(): $NamedCodec<$List<A>>;
+        xmap<S>(arg0: $Function_<A, S>, arg1: $Function_<S, A>, arg2: string): $NamedCodec<S>;
+        codec(): $Codec<A>;
+        fieldOf(arg0: string): $NamedMapCodec<A>;
+        flatXmap<S>(arg0: $Function_<A, $DataResult<S>>, arg1: $Function_<S, $DataResult<A>>, arg2: string): $NamedCodec<S>;
+    }
+}

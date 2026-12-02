@@ -1,19 +1,19 @@
-filename = 'MekanismGenerators-1.20.1-10.4.16.80.jar'
-name = 'Mekanism Generators'
+filename = 'MekanismGenerators-1.21.1-10.7.19.85.jar'
+name = 'Mekanism: Generators'
 side = ''
-x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
-x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'MekanismGenerators-1.20.1-10.4.16.80.jar'
+x-prismlauncher-version-number = 'MekanismGenerators-1.21.1-10.7.19.85.jar'
 
 [download]
-hash = '53fa707fd204ca1dd099a08995c2197145ff9a36'
+hash = '44c4d8006597580ff7e4101b5a22f7b426cdcaf6'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 6552914
+file-id = 7904061
 project-id = 268566
 
 [[x-prismlauncher-dependencies]]

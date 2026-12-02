@@ -1,10 +1,13 @@
 {
   "biomes": {
-    "sythian_torrids": true,
-    "wailing_garth": true,
-    "crimson_gardens": true,
-    "arisian_undergrowth": true,
-    "embur_bog": true
+    "comment": "Set Entry to False to disable generation of that biome",
+    "value": {
+      "netherdescent:arisian_undergrowth": true,
+      "netherdescent:crimson_gardens": true,
+      "netherdescent:embur_bog": true,
+      "netherdescent:sythian_torrids": true,
+      "netherdescent:wailing_garth": true
+    }
   },
   "regionWeight": {
     "comment": "Only used when using with Terrablender",

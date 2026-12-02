@@ -1,6 +1,3 @@
-
-[MachineResourceProductionConfig]
-
 	[MachineResourceProductionConfig.HydroponicBedConfig]
 		#Cooldown Time in Ticks [20 Ticks per Second] - Default: [100 (5s)]
 		maxProgress = 100
@@ -22,12 +19,14 @@
 		maxLavaTankSize = 2000
 
 	[MachineResourceProductionConfig.SimulatedHydroponicBedConfig]
-		#Cooldown Time in Ticks [20 Ticks per Second] - Default: [200 (5s)]
+		#Cooldown Time in Ticks [20 Ticks per Second] - Default: [600 (30s)]
 		maxProgress = 200
 		#Amount of Power Consumed per Operation - Default: [3000FE]
 		powerPerOperation = 3000
 		#Max Stored Power [FE] - Default: [20000 FE]
 		maxStoredPower = 20000
+		#Chance to increase the executions of the current processor, 0.1 = 10% chance - Default: [0.1]
+		chanceToIncreaseExecutions = 0.1
 
 	[MachineResourceProductionConfig.OreLaserBaseConfig]
 		#Max progress of the machine
@@ -176,4 +175,3 @@
 	[MachineResourceProductionConfig.FluidLaserBaseConfig]
 		#Max progress of the machine
 		maxProgress = 20
-

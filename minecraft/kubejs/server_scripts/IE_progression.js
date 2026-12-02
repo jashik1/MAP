@@ -26,7 +26,7 @@ ServerEvents.recipes(event => {
     ], {
         A: 'minecraft:clay',
         B: 'minecraft:bricks',
-        C: '#forge:sandstone'
+        C: '#c:sandstone/blocks'
     }).id('immersiveengineering:crafting/alloybrick')
         event.shaped(Item.of('immersiveengineering:alloybrick', 2), [
         ' C ',
@@ -35,19 +35,19 @@ ServerEvents.recipes(event => {
     ], {
         A: 'minecraft:clay',
         B: 'minecraft:bricks',
-        C: '#forge:sandstone'
+        C: '#c:sandstone/blocks'
     }).id('immersiveengineering:crafting/alloybrick_reverse')
     event.remove({id: 'createaddition:compat/immersiveengineering/item_application/kiln_brick'})
 
-    event.replaceInput({id: 'minecraft:flint_and_steel'}, 'minecraft:iron_ingot', '#forge:ingots/steel')
+    event.replaceInput({id: 'minecraft:flint_and_steel'}, 'minecraft:iron_ingot', '#c:ingots/steel')
     
     event.shaped(Item.of('immersiveengineering:steel_scaffolding_standard', 2), [
         'ABA',
         'BAB',
         'ABA'
     ], {
-        A: '#forge:rods/steel',
-        B: '#forge:ingots/steel'
+        A: '#c:rods/steel',
+        B: '#c:ingots/steel'
     }).id('immersiveengineering:crafting/steel_scaffolding_standard')
 
     event.shaped(Item.of('immersiveengineering:craftingtable', 1), [
@@ -55,8 +55,8 @@ ServerEvents.recipes(event => {
         'BCB',
         'BDB'
     ], {
-        A: '#forge:treated_wood_slab',
-        B: '#forge:rods/treated_wood',
+        A: '#immersiveengineering:treated_wood_slab',
+        B: '#c:rods/treated_wood',
         C: 'minecraft:crafting_table',
         D: 'minecraft:chest'
     }).id('immersiveengineering:crafting/craftingtable')
@@ -66,7 +66,7 @@ ServerEvents.recipes(event => {
         'BCB',
         'ABA'
     ], {
-        A: '#forge:sheetmetals/iron',
+        A: '#c:sheetmetals/iron',
         B: 'kubejs:simple_redstone_alloy_ingot',
         C: 'minecraft:copper_ingot'
     }).id('immersiveengineering:crafting/rs_engineering')
@@ -76,7 +76,7 @@ ServerEvents.recipes(event => {
         'BCB',
         'ABA'
     ], {
-        A: '#forge:sheetmetals/iron',
+        A: '#c:sheetmetals/iron',
         B: 'immersiveengineering:component_iron',
         C: 'minecraft:copper_ingot'
     }).id('immersiveengineering:crafting/light_engineering')
@@ -86,44 +86,83 @@ ServerEvents.recipes(event => {
         'BCB',
         'ABA'
     ], {
-        A: '#forge:sheetmetals/steel',
+        A: '#c:sheetmetals/steel',
         B: 'immersiveengineering:component_steel',
-        C: '#forge:ingots/electrum'
+        C: '#c:ingots/electrum'
     }).id('immersiveengineering:crafting/heavy_engineering')
 
-    event.shaped(Item.of('immersiveengineering:blueprint', '{blueprint:"Empty"}'), [
+    event.shaped(Item.of('immersiveengineering:blueprint[immersiveengineering:blueprint="Empty"]'), [
         'CCC',
         'BBB',
         'DAD'
     ], {
         A: 'minecraft:blue_dye',
         B: 'minecraft:paper',
-        C: '#forge:dusts/iron',
+        C: '#c:dusts/iron',
         D: 'minecraft:lapis_lazuli'
     })
 
-    event.shaped(Item.of('immersiveengineering:blueprint', '{blueprint:"molds"}'), [
+    event.shaped(Item.of('immersiveengineering:blueprint[immersiveengineering:blueprint="molds"]'), [
         'AAA',
         'ABA',
         'AAA'
     ], {
-        A: '#forge:plates/steel',
-        B: Item.of('immersiveengineering:blueprint', '{blueprint:"Empty"}').weakNBT()
+        A: '#c:plates/steel',
+        B: Item.of('immersiveengineering:blueprint[immersiveengineering:blueprint="Empty"]')
     }).id('immersiveengineering:crafting/blueprint_molds')
 
-    event.shaped(Item.of('immersiveengineering:blueprint', '{blueprint:"Mechanical Components"}'), [
+    event.shaped(Item.of('immersiveengineering:blueprint[immersiveengineering:blueprint="Mechanical Components"]'), [
         ' A ',
         'BCB',
         ' A '
     ], {
         A: 'immersiveengineering:component_iron',
         B: 'immersiveengineering:component_steel',
-        C: Item.of('immersiveengineering:blueprint', '{blueprint:"Empty"}').weakNBT()
+        C: Item.of('immersiveengineering:blueprint[immersiveengineering:blueprint="Empty"]')
     }).id('immersiveengineering:crafting/blueprint_mechanical_components')
 
-    event.recipes.immersiveengineering.blueprint('immersiveengineering:component_iron', ['2x #forge:plates/iron', 'minecraft:copper_ingot'], 'Mechanical Components').id('immersiveengineering:blueprint/component_iron')
-    event.recipes.immersiveengineering.blueprint('immersiveengineering:component_steel', ['2x #forge:plates/steel', 'minecraft:copper_ingot'], 'Mechanical Components').id('immersiveengineering:blueprint/component_steel')
+    //event.recipes.immersiveengineering.blueprint('immersiveengineering:component_iron', ['2x #forge:plates/iron', 'minecraft:copper_ingot'], 'Mechanical Components').id('immersiveengineering:blueprint/component_iron')
+    //event.recipes.immersiveengineering.blueprint('immersiveengineering:component_steel', ['2x #forge:plates/steel', 'minecraft:copper_ingot'], 'Mechanical Components').id('immersiveengineering:blueprint/component_steel')
     
+    event.custom({
+        type: "immersiveengineering:blueprint",
+        category: "Mechanical Components",
+        inputs: [
+            {
+            basePredicate: {
+                tag: "c:plates/iron"
+            },
+            count: 2
+            },
+            {
+            tag: "c:ingots/copper"
+            }
+        ],
+        result: {
+            id: "immersiveengineering:component_iron"
+        }
+    }).id('immersiveengineering:blueprint/component_iron')
+
+    event.custom({
+        type: "immersiveengineering:blueprint",
+        category: "Mechanical Components",
+        inputs: [
+            {
+            basePredicate: {
+                tag: "c:plates/steel"
+            },
+            count: 2
+            },
+            {
+            tag: "c:ingots/copper"
+            }
+        ],
+        result: {
+            id: "immersiveengineering:component_steel"
+        }
+    }).id('immersiveengineering:blueprint/component_steel')
+
+    /*
     event.shaped(Item.of('immersiveengineering:blueprint', '{blueprint:"electrode"}'), [
         'ABA',
         'DCD',
@@ -134,20 +173,21 @@ ServerEvents.recipes(event => {
         C: Item.of('immersiveengineering:blueprint', '{blueprint:"Empty"}').weakNBT(),
         D: Item.of('immersiveengineering:graphite_electrode', '{graphDmg:0}').weakNBT()
     }).id('immersiveengineering:blueprint/electrodes')
+    */
 
     event.shaped(Item.of('immersiveengineering:fluid_pipe', 3), [
         'AAA',
         'B B',
         'AAA'
     ], {
-        A: '#forge:plates/iron',
+        A: '#c:plates/iron',
         B: 'minecraft:bucket'
     }).id('immersiveengineering:crafting/fluid_pipe')
 
     event.shaped(Item.of('create:fluid_pipe'), [
         'ABA'
     ], {
-        A: '#forge:plates/copper',
+        A: '#c:plates/copper',
         B: 'immersiveengineering:fluid_pipe'
     }).id('create:crafting/kinetics/fluid_pipe')
     event.shaped(Item.of('create:fluid_pipe'), [
@@ -155,7 +195,7 @@ ServerEvents.recipes(event => {
         'B',
         'A'
     ], {
-        A: '#forge:plates/copper',
+        A: '#c:plates/copper',
         B: 'immersiveengineering:fluid_pipe'
     }).id('create:crafting/kinetics/fluid_pipe_vertical')
 
@@ -164,9 +204,9 @@ ServerEvents.recipes(event => {
         'C C',
         'ABA'
     ], {
-        A: '#forge:treated_wood',
-        B: '#forge:treated_wood_slab',
-        C: '#forge:rods/iron'
+        A: '#immersiveengineering:treated_wood',
+        B: '#immersiveengineering:treated_wood_slab',
+        C: '#c:rods/iron'
     }).id('immersiveengineering:crafting/wooden_barrel')
 
     event.remove({id: 'createaddition:compat/immersiveengineering/item_application/reinforced_blast_brick'})
@@ -175,7 +215,7 @@ ServerEvents.recipes(event => {
         'CDC',
         'ABA'
     ], {
-        A: '#forge:plates/steel',
+        A: '#c:plates/steel',
         B: 'minecraft:blaze_powder',
         C: 'minecraft:red_nether_bricks',
         D: 'immersiveengineering:blastbrick'
@@ -186,15 +226,15 @@ ServerEvents.recipes(event => {
         category: 'misc',
         key: {
             a: {
-                tag: 'forge:sheetmetals/steel'
+                tag: 'c:sheetmetals/steel'
             },
             b: {
-            type: 'immersiveengineering:fluid',
+            type: 'immersiveengineering:fluid_stack',
             amount: 1000,
             tag: 'minecraft:water'
             },
             c: {
-            tag: 'forge:plates/constantan'
+            tag: 'c:plates/constantan'
             }
         },
         pattern: [
@@ -205,8 +245,7 @@ ServerEvents.recipes(event => {
         quarter_turn: true,
         result: {
             count: 2,
-            item: 'immersiveengineering:radiator'
-        },
-        show_notification: true
+            id: 'immersiveengineering:radiator'
+        }
     }).id('immersiveengineering:crafting/radiator')
 })

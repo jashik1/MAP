@@ -1,18 +1,18 @@
-filename = 'TipTheScales-forge-1.20.1-9.0.0.1.jar'
+filename = 'TipTheScales-neoforge-1.21.1-16.0.0.1.jar'
 name = 'TipTheScales'
 side = ''
 x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'TipTheScales-forge-1.20.1-9.0.0.1.jar'
+x-prismlauncher-version-number = 'TipTheScales-neoforge-1.21.1-16.0.0.1.jar'
 
 [download]
-hash = 'fce3cbb3b72fa2b805b4097d4d63d9b8fb896a9e'
+hash = '9fd3e927696d9f55c8897900a69ac457747b6eb2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 4598450
+file-id = 5623843
 project-id = 282313

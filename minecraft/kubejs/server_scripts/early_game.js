@@ -11,6 +11,12 @@ event.remove([{ output: 'minecraft:stone_hoe' } , { output: 'minecraft:iron_hoe'
   ], {
     A: '#minecraft:planks'
   }).id('minecraft:stick')
+  event.shaped(Item.of('minecraft:stick', 16), [
+    'A',
+    'A'
+  ], {
+    A: '#minecraft:logs'
+  })
   event.shaped('minecraft:crafting_table', [
     'AAA',
     'AAA',
@@ -31,8 +37,9 @@ event.remove([{ output: 'minecraft:stone_hoe' } , { output: 'minecraft:iron_hoe'
       'A',
       'A'
     ], {
-      A: '#forge:treated_wood'
+      A: '#immersiveengineering:treated_wood'
     }).id('immersiveengineering:crafting/stick_treated')
+    /*
     event.shaped(Item.of('tconstruct:pattern', 1), [
     'AB',
     'BA'
@@ -40,6 +47,7 @@ event.remove([{ output: 'minecraft:stone_hoe' } , { output: 'minecraft:iron_hoe'
     A: '#minecraft:planks',
     B: '#forge:rods/wooden'
   }).id('tconstruct:tables/pattern')
+  */
     event.shaped(Item.of('minecraft:chest', 1), [
     'AAA',
     'ABA',
@@ -55,7 +63,7 @@ event.remove([{ output: 'minecraft:stone_hoe' } , { output: 'minecraft:iron_hoe'
   ], {
     A: '#minecraft:planks',
     B: '#minecraft:wooden_slabs',
-    C: '#forge:rods/iron'
+    C: '#c:rods/iron'
   }).id('minecraft:barrel')
   event.remove({id: 'minecraft:piston'})
   event.shaped(Item.of('minecraft:piston'), [
@@ -73,12 +81,12 @@ event.remove([{ output: 'minecraft:stone_hoe' } , { output: 'minecraft:iron_hoe'
 
   const iron_replace = ['minecart', 'hopper', 'cauldron', 'bucket']
   iron_replace.forEach(iron => {
-    event.replaceInput({id: `minecraft:${iron}`}, 'minecraft:iron_ingot', '#forge:plates/iron')
+    event.replaceInput({id: `minecraft:${iron}`}, 'minecraft:iron_ingot', '#c:plates/iron')
   })
   const sands = ['white', 'blue', 'pink', 'purple', 'black']
 	sands.forEach(sand => {
     event.campfireCooking(`minecraft:${sand}_stained_glass`, `biomeswevegone:${sand}_sand`, 0.35, 600)
 	})
-  event.campfireCooking('tconstruct:seared_brick', 'tconstruct:grout', 0.35, 600)
+  // event.campfireCooking('tconstruct:seared_brick', 'tconstruct:grout', 0.35, 600)
   event.campfireCooking('minecraft:glass', '#minecraft:smelts_to_glass', 0.35, 600)
 })

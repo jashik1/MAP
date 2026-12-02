@@ -1,3 +1,4 @@
+  /*
   ServerEvents.recipes(event => {
     event.remove({output: 'tconstruct:rod_cast'})
     event.remove({output: 'tconstruct:plate_cast'})
@@ -17,3 +18,4 @@
     event.remove({input: '#tconstruct:casts/single_use/wire', type: 'tconstruct:casting_table'})
 
   })
+    */

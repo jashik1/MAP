@@ -1,20 +1,24 @@
-filename = 'appliedenergistics2-forge-15.4.12.jar'
+filename = 'appliedenergistics2-19.2.20.jar'
 name = 'Applied Energistics 2'
 side = 'server'
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'AE2 15.4.12 [FORGE]'
+x-prismlauncher-version-number = 'AE2 19.2.20 [NEOFORGE]'
 
 [download]
-hash = '4e81984691e35c729880a11f72deb52dcc74d41f'
+hash = '6ea9ea3e1c036a1f036173f3f38d4f7badaf1d28'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9357405
+file-id = 9676922
 project-id = 223794
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '245211'
@@ -31,10 +35,6 @@ type = 'OPTIONAL'
 [[x-prismlauncher-dependencies]]
 addonId = '1173950'
 type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '238222'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '310111'

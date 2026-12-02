@@ -1,0 +1,180 @@
+import { $NamedCodec } from "@package/fr/frinn/custommachinery/api/codec";
+import { $Supplier_, $Function_, $Consumer_, $UnaryOperator_, $BiFunction, $BiFunction_, $Function } from "@package/java/util/function";
+import { $Decoder, $CompressorHolder, $DataResult, $MapEncoder, $DynamicOps, $MapCodec$ResultFunction, $Codec, $Lifecycle, $RecordBuilder, $MapCodec, $Encoder, $MapDecoder } from "@package/com/mojang/serialization";
+import { $Function4_, $Function3, $Function13_, $Function4, $Function5, $Pair, $Function6, $Function8_, $Function7, $Function8, $Function9, $Function3_, $Function14_, $Function10_, $Function7_, $Function15_, $Function11_, $Function6_, $Function5_, $Function16_, $Function9_, $Function12_ } from "@package/com/mojang/datafixers/util";
+import { $FriendlyByteBuf } from "@package/net/minecraft/network";
+import { $List, $Map_, $Map } from "@package/java/util";
+import { $Products$P10, $Products$P11, $Products$P12, $Products$P13, $Products$P14, $Products$P15, $Products$P16, $Products$P1, $Products$P5, $Products$P4, $Products$P3, $Products$P2, $Products$P9, $Products$P8, $Products$P7, $Products$P6 } from "@package/com/mojang/datafixers";
+import { $Applicative$Mu, $K1, $Applicative, $App } from "@package/com/mojang/datafixers/kinds";
+
+declare module "@package/fr/frinn/custommachinery/impl/codec" {
+    export class $NamedRecordCodec$Instance$Mu<O> implements $Applicative$Mu {
+    }
+    export class $PairCodec<F, S> implements $NamedCodec<$Pair<F, S>> {
+        name(): string;
+        decode<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<$Pair<$Pair<F, S>, T>>;
+        encode<T>(arg0: $DynamicOps<T>, arg1: $Pair<F, S>, arg2: T): $DataResult<T>;
+        static of<F, S>(arg0: $NamedCodec<F>, arg1: $NamedCodec<S>): $PairCodec<F, S>;
+        listOf(): $NamedCodec<$List<$Pair<F, S>>>;
+        listOf(arg0: string): $NamedCodec<$List<$Pair<F, S>>>;
+        comapFlatMap<S>(arg0: $Function_<$Pair<F, S>, $DataResult<S>>, arg1: $Function_<S, $Pair<F, S>>, arg2: string): $NamedCodec<S>;
+        encodeStart<T>(arg0: $DynamicOps<T>, arg1: $Pair<F, S>): $DataResult<T>;
+        flatComapMap<S>(arg0: $Function_<$Pair<F, S>, S>, arg1: $Function_<S, $DataResult<$Pair<F, S>>>, arg2: string): $NamedCodec<S>;
+        dispatch<E>(arg0: string, arg1: $Function_<E, $Pair<F, S>>, arg2: $Function_<$Pair<F, S>, $NamedCodec<E>>, arg3: string): $NamedMapCodec<E>;
+        dispatch<E>(arg0: $Function_<E, $Pair<F, S>>, arg1: $Function_<$Pair<F, S>, $NamedCodec<E>>, arg2: string): $NamedMapCodec<E>;
+        validate(arg0: $Function_<$Pair<F, S>, $DataResult<$Pair<F, S>>>): $NamedCodec<$Pair<F, S>>;
+        read<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<$Pair<F, S>>;
+        copy(arg0: $Pair<F, S>): $Pair<F, S>;
+        toNetwork(arg0: $Pair<F, S>, arg1: $FriendlyByteBuf): void;
+        optionalFieldOf(arg0: string): $NamedMapCodec<($Pair<F, S>) | undefined>;
+        optionalFieldOf(arg0: string, arg1: $Supplier_<$Pair<F, S>>): $NamedMapCodec<$Pair<F, S>>;
+        optionalFieldOf(arg0: string, arg1: $Pair<F, S>): $NamedMapCodec<$Pair<F, S>>;
+        fromNetwork(arg0: $FriendlyByteBuf): $Pair<F, S>;
+        forcedListOf(arg0: string): $NamedCodec<$List<$Pair<F, S>>>;
+        forcedListOf(): $NamedCodec<$List<$Pair<F, S>>>;
+        xmap<S>(arg0: $Function_<$Pair<F, S>, S>, arg1: $Function_<S, $Pair<F, S>>, arg2: string): $NamedCodec<S>;
+        codec(): $Codec<$Pair<F, S>>;
+        fieldOf(arg0: string): $NamedMapCodec<$Pair<F, S>>;
+        flatXmap<S>(arg0: $Function_<$Pair<F, S>, $DataResult<S>>, arg1: $Function_<S, $DataResult<$Pair<F, S>>>, arg2: string): $NamedCodec<S>;
+    }
+    export class $NamedMapCodec<A> extends $CompressorHolder implements $MapDecoder<A>, $MapEncoder<A>, $NamedCodec<A> {
+        decode<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<$Pair<A, T>>;
+        encode<T>(arg0: $DynamicOps<T>, arg1: A, arg2: T): $DataResult<T>;
+        static of<A>(arg0: $MapDecoder<A>, arg1: $MapEncoder<A>, arg2: string): $NamedMapCodec<A>;
+        orElse(arg0: $Consumer_<string>, arg1: A): $NamedMapCodec<A>;
+        orElse(arg0: $UnaryOperator_<string>, arg1: A): $NamedMapCodec<A>;
+        orElse(arg0: A): $NamedMapCodec<A>;
+        aliases(...arg0: string[]): $NamedMapCodec<A>;
+        orElseGet(arg0: $UnaryOperator_<string>, arg1: $Supplier_<A>): $NamedMapCodec<A>;
+        orElseGet(arg0: $Supplier_<A>): $NamedMapCodec<A>;
+        orElseGet(arg0: $Consumer_<string>, arg1: $Supplier_<A>): $NamedMapCodec<A>;
+        withLifecycle(arg0: $Lifecycle): $NamedMapCodec<A>;
+        mapCodec(): $MapCodec<A>;
+        mapResult(arg0: $MapCodec$ResultFunction<A>): $NamedMapCodec<A>;
+        forGetter<O>(arg0: $Function_<O, A>): $NamedRecordCodec<O, A>;
+        compressedDecode<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<A>;
+        map<B>(arg0: $Function_<A, B>): $MapDecoder<B>;
+        flatMap<B>(arg0: $Function_<A, $DataResult<B>>): $MapDecoder<B>;
+        decoder(): $Decoder<A>;
+        ap<E>(arg0: $MapDecoder<$Function_<A, E>>): $MapDecoder<E>;
+        compressedBuilder<T>(arg0: $DynamicOps<T>): $RecordBuilder<T>;
+        encoder(): $Encoder<A>;
+        flatComap<B>(arg0: $Function_<B, $DataResult<A>>): $MapEncoder<B>;
+        comap<B>(arg0: $Function_<B, A>): $MapEncoder<B>;
+        listOf(): $NamedCodec<$List<A>>;
+        listOf(arg0: string): $NamedCodec<$List<A>>;
+        comapFlatMap<S>(arg0: $Function_<A, $DataResult<S>>, arg1: $Function_<S, A>, arg2: string): $NamedCodec<S>;
+        encodeStart<T>(arg0: $DynamicOps<T>, arg1: A): $DataResult<T>;
+        flatComapMap<S>(arg0: $Function_<A, S>, arg1: $Function_<S, $DataResult<A>>, arg2: string): $NamedCodec<S>;
+        dispatch<E>(arg0: string, arg1: $Function_<E, A>, arg2: $Function_<A, $NamedCodec<E>>, arg3: string): $NamedMapCodec<E>;
+        dispatch<E>(arg0: $Function_<E, A>, arg1: $Function_<A, $NamedCodec<E>>, arg2: string): $NamedMapCodec<E>;
+        validate(arg0: $Function_<A, $DataResult<A>>): $NamedCodec<A>;
+        read<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<A>;
+        copy(arg0: A): A;
+        toNetwork(arg0: A, arg1: $FriendlyByteBuf): void;
+        optionalFieldOf(arg0: string): $NamedMapCodec<(A) | undefined>;
+        optionalFieldOf(arg0: string, arg1: $Supplier_<A>): $NamedMapCodec<A>;
+        optionalFieldOf(arg0: string, arg1: A): $NamedMapCodec<A>;
+        fromNetwork(arg0: $FriendlyByteBuf): A;
+        forcedListOf(arg0: string): $NamedCodec<$List<A>>;
+        forcedListOf(): $NamedCodec<$List<A>>;
+        xmap<S>(arg0: $Function_<A, S>, arg1: $Function_<S, A>, arg2: string): $NamedCodec<S>;
+        codec(): $Codec<A>;
+        fieldOf(arg0: string): $NamedMapCodec<A>;
+        flatXmap<S>(arg0: $Function_<A, $DataResult<S>>, arg1: $Function_<S, $DataResult<A>>, arg2: string): $NamedCodec<S>;
+        constructor();
+    }
+    export class $UnboundedMapCodec<K, V> implements $NamedCodec<$Map<K, V>> {
+        name(): string;
+        decode<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<$Pair<$Map<K, V>, T>>;
+        encode<T>(arg0: $DynamicOps<T>, arg1: $Map_<K, V>, arg2: T): $DataResult<T>;
+        static of<K, V>(arg0: $NamedCodec<K>, arg1: $NamedCodec<V>, arg2: string): $UnboundedMapCodec<K, V>;
+        listOf(): $NamedCodec<$List<$Map<K, V>>>;
+        listOf(arg0: string): $NamedCodec<$List<$Map<K, V>>>;
+        comapFlatMap<S>(arg0: $Function_<$Map<K, V>, $DataResult<S>>, arg1: $Function_<S, $Map<K, V>>, arg2: string): $NamedCodec<S>;
+        encodeStart<T>(arg0: $DynamicOps<T>, arg1: $Map_<K, V>): $DataResult<T>;
+        flatComapMap<S>(arg0: $Function_<$Map<K, V>, S>, arg1: $Function_<S, $DataResult<$Map<K, V>>>, arg2: string): $NamedCodec<S>;
+        dispatch<E>(arg0: string, arg1: $Function_<E, $Map<K, V>>, arg2: $Function_<$Map<K, V>, $NamedCodec<E>>, arg3: string): $NamedMapCodec<E>;
+        dispatch<E>(arg0: $Function_<E, $Map<K, V>>, arg1: $Function_<$Map<K, V>, $NamedCodec<E>>, arg2: string): $NamedMapCodec<E>;
+        validate(arg0: $Function_<$Map<K, V>, $DataResult<$Map<K, V>>>): $NamedCodec<$Map<K, V>>;
+        read<T>(arg0: $DynamicOps<T>, arg1: T): $DataResult<$Map<K, V>>;
+        copy(arg0: $Map_<K, V>): $Map<K, V>;
+        toNetwork(arg0: $Map_<K, V>, arg1: $FriendlyByteBuf): void;
+        optionalFieldOf(arg0: string): $NamedMapCodec<($Map<K, V>) | undefined>;
+        optionalFieldOf(arg0: string, arg1: $Supplier_<$Map<K, V>>): $NamedMapCodec<$Map<K, V>>;
+        optionalFieldOf(arg0: string, arg1: $Map_<K, V>): $NamedMapCodec<$Map<K, V>>;
+        fromNetwork(arg0: $FriendlyByteBuf): $Map<K, V>;
+        forcedListOf(arg0: string): $NamedCodec<$List<$Map<K, V>>>;
+        forcedListOf(): $NamedCodec<$List<$Map<K, V>>>;
+        xmap<S>(arg0: $Function_<$Map<K, V>, S>, arg1: $Function_<S, $Map<K, V>>, arg2: string): $NamedCodec<S>;
+        codec(): $Codec<$Map<K, V>>;
+        fieldOf(arg0: string): $NamedMapCodec<$Map<K, V>>;
+        flatXmap<S>(arg0: $Function_<$Map<K, V>, $DataResult<S>>, arg1: $Function_<S, $DataResult<$Map<K, V>>>, arg2: string): $NamedCodec<S>;
+    }
+    export class $NamedRecordCodec$Mu<O> implements $K1 {
+        constructor();
+    }
+    export class $NamedRecordCodec<O, F> implements $App<$NamedRecordCodec$Mu<O>, F> {
+        static of<O, F>(arg0: $Function_<O, F>, arg1: $NamedMapCodec<F>): $NamedRecordCodec<O, F>;
+        static create<O>(arg0: $Function_<$NamedRecordCodec$Instance<O>, $App<$NamedRecordCodec$Mu<O>, O>>, arg1: string): $NamedMapCodec<O>;
+        static instance<O>(): $NamedRecordCodec$Instance<O>;
+        static build<O>(arg0: $App<$NamedRecordCodec$Mu<O>, O>, arg1: string): $NamedMapCodec<O>;
+        static unbox<O, F>(arg0: $App<$NamedRecordCodec$Mu<O>, F>): $NamedRecordCodec<O, F>;
+        static point<O, F>(arg0: F): $NamedRecordCodec<O, F>;
+    }
+    export class $NamedRecordCodec$Instance<O> implements $Applicative<$NamedRecordCodec$Mu<O>, $NamedRecordCodec$Instance$Mu<O>> {
+        map<T, R>(arg0: $Function_<T, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap4<T1, T2, T3, T4, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function4_<T1, T2, T3, T4, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap3<T1, T2, T3, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function3_<T1, T2, T3, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>): $App<$NamedRecordCodec$Mu<O>, R>;
+        point<A>(arg0: A): $App<$NamedRecordCodec$Mu<O>, A>;
+        lift1<A, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function_<A, R>>): $Function<$App<$NamedRecordCodec$Mu<O>, A>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        ap2<A, B, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $BiFunction_<A, B, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, A>, arg2: $App<$NamedRecordCodec$Mu<O>, B>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap<A, R>(arg0: $Function_<A, R>, arg1: $App<$NamedRecordCodec$Mu<O>, A>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap<A, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function_<A, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, A>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap15<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function15_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>, arg11: $App<$NamedRecordCodec$Mu<O>, T11>, arg12: $App<$NamedRecordCodec$Mu<O>, T12>, arg13: $App<$NamedRecordCodec$Mu<O>, T13>, arg14: $App<$NamedRecordCodec$Mu<O>, T14>, arg15: $App<$NamedRecordCodec$Mu<O>, T15>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift9<T1, T2, T3, T4, T5, T6, T7, T8, T9, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function9_<T1, T2, T3, T4, T5, T6, T7, T8, T9, R>>): $Function9<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, T4>, $App<$NamedRecordCodec$Mu<O>, T5>, $App<$NamedRecordCodec$Mu<O>, T6>, $App<$NamedRecordCodec$Mu<O>, T7>, $App<$NamedRecordCodec$Mu<O>, T8>, $App<$NamedRecordCodec$Mu<O>, T9>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        ap9<T1, T2, T3, T4, T5, T6, T7, T8, T9, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function9_<T1, T2, T3, T4, T5, T6, T7, T8, T9, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift5<T1, T2, T3, T4, T5, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function5_<T1, T2, T3, T4, T5, R>>): $Function5<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, T4>, $App<$NamedRecordCodec$Mu<O>, T5>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        ap8<T1, T2, T3, T4, T5, T6, T7, T8, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function8_<T1, T2, T3, T4, T5, T6, T7, T8, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift6<T1, T2, T3, T4, T5, T6, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function6_<T1, T2, T3, T4, T5, T6, R>>): $Function6<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, T4>, $App<$NamedRecordCodec$Mu<O>, T5>, $App<$NamedRecordCodec$Mu<O>, T6>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        lift8<T1, T2, T3, T4, T5, T6, T7, T8, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function8_<T1, T2, T3, T4, T5, T6, T7, T8, R>>): $Function8<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, T4>, $App<$NamedRecordCodec$Mu<O>, T5>, $App<$NamedRecordCodec$Mu<O>, T6>, $App<$NamedRecordCodec$Mu<O>, T7>, $App<$NamedRecordCodec$Mu<O>, T8>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        apply5<T1, T2, T3, T4, T5, R>(arg0: $Function5_<T1, T2, T3, T4, T5, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift4<T1, T2, T3, T4, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function4_<T1, T2, T3, T4, R>>): $Function4<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, T4>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        ap6<T1, T2, T3, T4, T5, T6, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function6_<T1, T2, T3, T4, T5, T6, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift2<A, B, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $BiFunction_<A, B, R>>): $BiFunction<$App<$NamedRecordCodec$Mu<O>, A>, $App<$NamedRecordCodec$Mu<O>, B>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        ap14<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function14_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>, arg11: $App<$NamedRecordCodec$Mu<O>, T11>, arg12: $App<$NamedRecordCodec$Mu<O>, T12>, arg13: $App<$NamedRecordCodec$Mu<O>, T13>, arg14: $App<$NamedRecordCodec$Mu<O>, T14>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap7<T1, T2, T3, T4, T5, T6, T7, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function7_<T1, T2, T3, T4, T5, T6, T7, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>): $App<$NamedRecordCodec$Mu<O>, R>;
+        apply7<T1, T2, T3, T4, T5, T6, T7, R>(arg0: $Function7_<T1, T2, T3, T4, T5, T6, T7, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap10<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function10_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>): $App<$NamedRecordCodec$Mu<O>, R>;
+        apply8<T1, T2, T3, T4, T5, T6, T7, T8, R>(arg0: $Function8_<T1, T2, T3, T4, T5, T6, T7, T8, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift3<T1, T2, T3, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function3_<T1, T2, T3, R>>): $Function3<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        ap16<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function16_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>, arg11: $App<$NamedRecordCodec$Mu<O>, T11>, arg12: $App<$NamedRecordCodec$Mu<O>, T12>, arg13: $App<$NamedRecordCodec$Mu<O>, T13>, arg14: $App<$NamedRecordCodec$Mu<O>, T14>, arg15: $App<$NamedRecordCodec$Mu<O>, T15>, arg16: $App<$NamedRecordCodec$Mu<O>, T16>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap11<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function11_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>, arg11: $App<$NamedRecordCodec$Mu<O>, T11>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap5<T1, T2, T3, T4, T5, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function5_<T1, T2, T3, T4, T5, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap12<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function12_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>, arg11: $App<$NamedRecordCodec$Mu<O>, T11>, arg12: $App<$NamedRecordCodec$Mu<O>, T12>): $App<$NamedRecordCodec$Mu<O>, R>;
+        ap13<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function13_<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, R>>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>, arg10: $App<$NamedRecordCodec$Mu<O>, T10>, arg11: $App<$NamedRecordCodec$Mu<O>, T11>, arg12: $App<$NamedRecordCodec$Mu<O>, T12>, arg13: $App<$NamedRecordCodec$Mu<O>, T13>): $App<$NamedRecordCodec$Mu<O>, R>;
+        apply6<T1, T2, T3, T4, T5, T6, R>(arg0: $Function6_<T1, T2, T3, T4, T5, T6, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>): $App<$NamedRecordCodec$Mu<O>, R>;
+        apply9<T1, T2, T3, T4, T5, T6, T7, T8, T9, R>(arg0: $Function9_<T1, T2, T3, T4, T5, T6, T7, T8, T9, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>, arg5: $App<$NamedRecordCodec$Mu<O>, T5>, arg6: $App<$NamedRecordCodec$Mu<O>, T6>, arg7: $App<$NamedRecordCodec$Mu<O>, T7>, arg8: $App<$NamedRecordCodec$Mu<O>, T8>, arg9: $App<$NamedRecordCodec$Mu<O>, T9>): $App<$NamedRecordCodec$Mu<O>, R>;
+        lift7<T1, T2, T3, T4, T5, T6, T7, R>(arg0: $App<$NamedRecordCodec$Mu<O>, $Function7_<T1, T2, T3, T4, T5, T6, T7, R>>): $Function7<$App<$NamedRecordCodec$Mu<O>, T1>, $App<$NamedRecordCodec$Mu<O>, T2>, $App<$NamedRecordCodec$Mu<O>, T3>, $App<$NamedRecordCodec$Mu<O>, T4>, $App<$NamedRecordCodec$Mu<O>, T5>, $App<$NamedRecordCodec$Mu<O>, T6>, $App<$NamedRecordCodec$Mu<O>, T7>, $App<$NamedRecordCodec$Mu<O>, R>>;
+        apply4<T1, T2, T3, T4, R>(arg0: $Function4_<T1, T2, T3, T4, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>, arg4: $App<$NamedRecordCodec$Mu<O>, T4>): $App<$NamedRecordCodec$Mu<O>, R>;
+        apply2<A, B, R>(arg0: $BiFunction_<A, B, R>, arg1: $App<$NamedRecordCodec$Mu<O>, A>, arg2: $App<$NamedRecordCodec$Mu<O>, B>): $App<$NamedRecordCodec$Mu<O>, R>;
+        apply3<T1, T2, T3, R>(arg0: $Function3_<T1, T2, T3, R>, arg1: $App<$NamedRecordCodec$Mu<O>, T1>, arg2: $App<$NamedRecordCodec$Mu<O>, T2>, arg3: $App<$NamedRecordCodec$Mu<O>, T3>): $App<$NamedRecordCodec$Mu<O>, R>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>, arg10: $App<$NamedRecordCodec$Mu<O>, T11>): $Products$P11<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>): $Products$P10<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>): $Products$P9<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>, arg10: $App<$NamedRecordCodec$Mu<O>, T11>, arg11: $App<$NamedRecordCodec$Mu<O>, T12>, arg12: $App<$NamedRecordCodec$Mu<O>, T13>, arg13: $App<$NamedRecordCodec$Mu<O>, T14>, arg14: $App<$NamedRecordCodec$Mu<O>, T15>, arg15: $App<$NamedRecordCodec$Mu<O>, T16>): $Products$P16<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>, arg10: $App<$NamedRecordCodec$Mu<O>, T11>, arg11: $App<$NamedRecordCodec$Mu<O>, T12>, arg12: $App<$NamedRecordCodec$Mu<O>, T13>, arg13: $App<$NamedRecordCodec$Mu<O>, T14>, arg14: $App<$NamedRecordCodec$Mu<O>, T15>): $Products$P15<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>, arg10: $App<$NamedRecordCodec$Mu<O>, T11>, arg11: $App<$NamedRecordCodec$Mu<O>, T12>, arg12: $App<$NamedRecordCodec$Mu<O>, T13>, arg13: $App<$NamedRecordCodec$Mu<O>, T14>): $Products$P14<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>, arg10: $App<$NamedRecordCodec$Mu<O>, T11>, arg11: $App<$NamedRecordCodec$Mu<O>, T12>, arg12: $App<$NamedRecordCodec$Mu<O>, T13>): $Products$P13<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>, arg8: $App<$NamedRecordCodec$Mu<O>, T9>, arg9: $App<$NamedRecordCodec$Mu<O>, T10>, arg10: $App<$NamedRecordCodec$Mu<O>, T11>, arg11: $App<$NamedRecordCodec$Mu<O>, T12>): $Products$P12<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>;
+        group<T1, T2, T3>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>): $Products$P3<$NamedRecordCodec$Mu<O>, T1, T2, T3>;
+        group<T1, T2>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>): $Products$P2<$NamedRecordCodec$Mu<O>, T1, T2>;
+        group<T1>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>): $Products$P1<$NamedRecordCodec$Mu<O>, T1>;
+        group<T1, T2, T3, T4, T5, T6, T7, T8>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>, arg7: $App<$NamedRecordCodec$Mu<O>, T8>): $Products$P8<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7, T8>;
+        group<T1, T2, T3, T4, T5, T6, T7>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>, arg6: $App<$NamedRecordCodec$Mu<O>, T7>): $Products$P7<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6, T7>;
+        group<T1, T2, T3, T4, T5, T6>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>, arg5: $App<$NamedRecordCodec$Mu<O>, T6>): $Products$P6<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5, T6>;
+        group<T1, T2, T3, T4, T5>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>, arg4: $App<$NamedRecordCodec$Mu<O>, T5>): $Products$P5<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4, T5>;
+        group<T1, T2, T3, T4>(arg0: $App<$NamedRecordCodec$Mu<O>, T1>, arg1: $App<$NamedRecordCodec$Mu<O>, T2>, arg2: $App<$NamedRecordCodec$Mu<O>, T3>, arg3: $App<$NamedRecordCodec$Mu<O>, T4>): $Products$P4<$NamedRecordCodec$Mu<O>, T1, T2, T3, T4>;
+        constructor();
+    }
+}

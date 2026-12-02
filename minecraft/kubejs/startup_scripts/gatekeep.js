@@ -6,4 +6,5 @@ StartupEvents.registry('item', event => {
     event.create('simple_redstone_alloy_ingot')
     event.create('simple_redstone_alloy_nugget')
     event.create('simple_redstone_alloy_block')
+    event.create('storage_casing')
 })

@@ -1,0 +1,9 @@
+export * as component from "@package/fr/frinn/custommachinery/api/component";
+export * as machine from "@package/fr/frinn/custommachinery/api/machine";
+export * as crafting from "@package/fr/frinn/custommachinery/api/crafting";
+export * as network from "@package/fr/frinn/custommachinery/api/network";
+export * as codec from "@package/fr/frinn/custommachinery/api/codec";
+export * as integration from "@package/fr/frinn/custommachinery/api/integration";
+export * as requirement from "@package/fr/frinn/custommachinery/api/requirement";
+export * as upgrade from "@package/fr/frinn/custommachinery/api/upgrade";
+export * as guielement from "@package/fr/frinn/custommachinery/api/guielement";

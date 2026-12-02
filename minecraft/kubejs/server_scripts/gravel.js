@@ -1,18 +1,30 @@
 LootJS.modifiers(event => {
-    event.addBlockLootModifier("minecraft:gravel")
-         .removeLoot(Ingredient.all)
-         .addWeightedLoot([3, 8],
-            [Item.of("minecraft:flint").withChance(3),
-             Item.of("kubejs:pebble").withChance(30),
-             Item.of("kubejs:andesite_pebble").withChance(20),
-             Item.of("kubejs:granite_pebble").withChance(10),
-             Item.of("kubejs:diorite_pebble").withChance(10),
-             Item.of("kubejs:deepslate_pebble").withChance(5),
-             Item.of("kubejs:calcite_pebble").withChance(3),
-             Item.of("kubejs:rock").withChance(15),
-             Item.of("kubejs:mossy_pebble").withChance(3),
-             Item.of("minecraft:iron_nugget").withChance(1.25)
-            ])
+    event
+        .addBlockModifier("minecraft:gravel")
+        .removeLoot(Ingredient.all)
+        .pool(pool => {
+            pool.rolls([3, 8])
+            pool.addEntry(
+                LootEntry.of("minecraft:flint").withWeight(12))
+            pool.addEntry(
+                LootEntry.of("kubejs:pebble").withWeight(120))
+            pool.addEntry(
+                LootEntry.of("kubejs:andesite_pebble").withWeight(80))
+            pool.addEntry(
+                LootEntry.of("kubejs:granite_pebble").withWeight(40))
+            pool.addEntry(
+                LootEntry.of("kubejs:diorite_pebble").withWeight(40))
+            pool.addEntry(
+                LootEntry.of("kubejs:deepslate_pebble").withWeight(20))
+            pool.addEntry(
+                LootEntry.of("kubejs:calcite_pebble").withWeight(12))
+            pool.addEntry(
+                LootEntry.of("kubejs:rock").withWeight(60))
+            pool.addEntry(
+                LootEntry.of("kubejs:mossy_pebble").withWeight(12))
+            pool.addEntry(
+                LootEntry.of("minecraft:iron_nugget").withWeight(5))
+        })
 })
 ServerEvents.recipes(event => {
     event.shapeless(

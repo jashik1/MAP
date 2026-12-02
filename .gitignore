@@ -14,3 +14,7 @@ minecraft/config/jei/
 instance.cfg
 mmc-pack.json
 minecraft/config/brandon3055/contributors.json
+minecraft/command_history.txt
+minecraft/config/ftbchunks-client.snbt
+minecraft/config/ftbchunks-world.snbt
+minecraft/config/Mekanism/client.toml

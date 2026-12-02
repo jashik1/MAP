@@ -1,9 +1,10 @@
 ServerEvents.recipes(event => {
-  event.recipes.tconstruct.casting_basin('create:andesite_alloy').fluid('tconstruct:molten_copper', 20).cast('#forge:andesite').cast_consumed(true).cooling_time(30)
-  event.recipes.create.mixing('create:andesite_alloy', ['minecraft:andesite', '2x #forge:nuggets/copper'])
+  //event.recipes.tconstruct.casting_basin('create:andesite_alloy').fluid('tconstruct:molten_copper', 20).cast('#forge:andesite').cast_consumed(true).cooling_time(30)
+  event.recipes.create.mixing('create:andesite_alloy', ['minecraft:andesite', Ingredient.of('#c:nuggets/copper', 2)])
 
+  /*
   const transitionalItem = 'kubejs:unprocessed_hardened_brass_sheet'
-  event.recipes.create.sequenced_assembly(
+  event.recipes.createSequencedAssembly(
       [
         'kubejs:hardened_brass_sheet'
       ],
@@ -19,9 +20,10 @@ ServerEvents.recipes(event => {
     )
     .transitionalItem(transitionalItem)
     .loops(1)
+*/
 
   const transitionalItem2 = 'create:incomplete_precision_mechanism'
-  event.recipes.create.sequenced_assembly(
+  event.recipes.createSequencedAssembly(
       [
         'create:precision_mechanism'
       ],
@@ -39,13 +41,13 @@ ServerEvents.recipes(event => {
     .id('create:sequenced_assembly/precision_mechanism')
 
     event.replaceInput({id: 'create:item_application/brass_casing_from_log'}, 'create:brass_ingot', 'kubejs:hardened_brass_sheet')
-    event.replaceInput({id: 'create:item_application/brass_casing_from_log'}, '#forge:stripped_logs', 'create:andesite_casing')
+    event.replaceInput({id: 'create:item_application/brass_casing_from_log'}, '#c:stripped_logs', 'create:andesite_casing')
     event.remove({id: 'create:item_application/brass_casing_from_wood'})
-    event.replaceInput({id: 'create:item_application/copper_casing_from_log'}, '#forge:stripped_logs', 'create:andesite_casing')
+    event.replaceInput({id: 'create:item_application/copper_casing_from_log'}, '#c:stripped_logs', 'create:andesite_casing')
     event.remove({id: 'create:item_application/copper_casing_from_wood'})
 
-    event.recipes.create.crushing(Item.of('minecraft:quartz').withChance(0.9), '#create:stone_types/diorite').id('create:crushing/diorite_recycling')
-    event.recipes.create.milling(Item.of('minecraft:quartz').withChance(0.6), '#create:stone_types/diorite').id('create:crushing/diorite')
+    event.recipes.create.crushing([CreateItem.of('minecraft:quartz', 0.9)], Ingredient.of('#create:stone_types/diorite')).id('create:crushing/diorite_recycling')
+    event.recipes.create.milling([CreateItem.of('minecraft:quartz', 0.6)], Ingredient.of('#create:stone_types/diorite')).id('create:crushing/diorite')
 
     event.shaped(Item.of('create:mechanical_press', 1), [
       ' B ',
@@ -55,7 +57,7 @@ ServerEvents.recipes(event => {
       A: 'create:andesite_casing',
       B: 'create:shaft',
       C: 'minecraft:iron_block',
-      D: '#forge:plates/iron',
+      D: '#c:plates/iron',
       E: 'create:cogwheel'
     }).id('create:crafting/kinetics/mechanical_press')
 
@@ -94,7 +96,7 @@ ServerEvents.recipes(event => {
       'ABA',
       ' A '
     ], {
-      A: '#forge:plates/copper',
+      A: '#c:plates/copper',
       B: 'minecraft:dried_kelp'
     })
 
@@ -103,8 +105,8 @@ ServerEvents.recipes(event => {
       'BCB',
       'ABA'
     ], {
-      A: '#forge:plates/copper',
-      B: '#forge:glass',
+      A: '#c:plates/copper',
+      B: '#c:glass_blocks',
       C: 'minecraft:barrel'
     }).id('create:crafting/kinetics/fluid_tank')
 
@@ -115,7 +117,7 @@ ServerEvents.recipes(event => {
     ], {
       A: 'create:andesite_casing',
       B: 'kubejs:millstone_gear',
-      C: '#forge:stone'
+      C: '#c:stones'
     }).id('create:crafting/kinetics/millstone')
 
     event.shaped(Item.of('kubejs:millstone_gear', 1), [
@@ -124,7 +126,7 @@ ServerEvents.recipes(event => {
       'BBB'
     ], {
       A: 'create:shaft',
-      B: '#forge:stone'
+      B: '#c:stones'
     })
 
     event.shaped(Item.of('create:deployer', 1), [
@@ -175,18 +177,18 @@ ServerEvents.recipes(event => {
     A: 'create:shaft',
     B: 'kubejs:hardened_brass_sheet',
     C: 'createaddition:copper_spool',
-    D: '#forge:rods/iron',
-    E: '#forge:plates/iron',
+    D: '#c:rods/iron',
+    E: '#c:plates/iron',
     F: 'createaddition:capacitor'
   }).id('createaddition:mechanical_crafting/alternator')
 
-  event.replaceInput({id: 'createaddition:crafting/spool'}, '#forge:nuggets/iron', '#forge:rods/iron')
+  event.replaceInput({id: 'createaddition:crafting/spool'}, '#c:nuggets/iron', '#c:rods/iron')
 
   event.shaped(Item.of('create:mechanical_saw', 1), [
     'ABA',
     'DCD'
   ], {
-    A: '#forge:plates/iron',
+    A: '#c:plates/iron',
     B: 'immersiveengineering:sawblade',
     C: 'create:brass_casing',
     D: 'create:shaft'
@@ -197,9 +199,9 @@ ServerEvents.recipes(event => {
     'ABA',
     'CA '
   ], {
-    A: '#forge:plates/steel',
-    B: '#forge:ingots/steel',
-    C: '#forge:storage_blocks/steel'
+    A: '#c:plates/steel',
+    B: '#c:ingots/steel',
+    C: '#c:storage_blocks/steel'
   }).id('immersiveengineering:crafting/drillhead_steel')
 
   event.shaped(Item.of('create:mechanical_drill', 1), [
@@ -207,7 +209,7 @@ ServerEvents.recipes(event => {
     'ACA',
     ' D '
   ], {
-    A: '#forge:plates/iron',
+    A: '#c:plates/iron',
     B: 'immersiveengineering:drillhead_steel',
     C: 'create:brass_casing',
     D: 'create:shaft'

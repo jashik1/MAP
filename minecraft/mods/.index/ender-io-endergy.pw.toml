@@ -1,0 +1,21 @@
+filename = 'enderio_endergy-8.0.1-alpha.jar'
+name = 'Ender IO Endergy'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = 'Endergy - v8.0.1-alpha'
+
+[download]
+hash = '0e11c90126ced29d47b529aac3a29a95c258d9bc'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8017169
+project-id = 304346
+
+[[x-prismlauncher-dependencies]]
+addonId = '64578'
+type = 'REQUIRED'

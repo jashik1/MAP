@@ -1,28 +1,20 @@
-filename = 'EnderIO-1.20.1-6.2.18-beta-all.jar'
+filename = 'enderio-8.2.14-beta.jar'
 name = 'Ender IO'
-side = ''
-x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.20.1' ]
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'Ender IO - 6.2.18-beta'
+x-prismlauncher-version-number = 'Ender IO - v8.2.14-beta'
 
 [download]
-hash = '33587f98f2d96507de0e9d2f57f5ab35328ace7d'
+hash = 'bb72031e962402ba65dee7bf9e3083280c310b0a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7726916
+file-id = 9636417
 project-id = 64578
-
-[[x-prismlauncher-dependencies]]
-addonId = '268560'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '223794'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '238222'
@@ -30,6 +22,14 @@ type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '841890'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '223794'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '268560'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
