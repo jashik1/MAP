@@ -1,0 +1,409 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "5500000000001000"
+	group: ""
+	id: "5500000000001000"
+	images: [ ]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5500000000000001"
+			tasks: [{
+				id: "6600000000000001"
+				item: { count: 1, id: "kubejs:pebble" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			id: "5500000000000002"
+			tasks: [{
+				id: "6600000000000002"
+				item: { count: 1, id: "minecraft:flint" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			id: "5500000000000003"
+			tasks: [{
+				id: "6600000000000003"
+				item: { count: 1, id: "minecraft:stick" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000000000003"]
+			id: "5500000000000004"
+			tasks: [{
+				id: "6600000000000004"
+				item: { components: { "ftbquests:missing_item": "tconstruct:pattern" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000000000004"]
+			id: "5500000000000005"
+			tasks: [{
+				id: "6600000000000005"
+				item: { components: { "ftbquests:missing_item": "tconstruct:part_builder" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["595917682FDB8C90"]
+			id: "550000000000000A"
+			tasks: [{
+				id: "660000000000000A"
+				item: { count: 1, id: "minecraft:campfire" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["595917682FDB8C90"]
+			id: "550000000000000B"
+			tasks: [{
+				id: "660000000000000B"
+				item: { components: { "ftbquests:missing_item": "tconstruct:grout" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"550000000000000B"
+				"550000000000000A"
+			]
+			id: "550000000000000C"
+			tasks: [{
+				id: "660000000000000C"
+				item: { components: { "ftbquests:missing_item": "tconstruct:seared_brick" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["550000000000000C"]
+			id: "550000000000000D"
+			tasks: [{
+				id: "660000000000000D"
+				item: { components: { "ftbquests:missing_item": "tconstruct:seared_heater" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["550000000000000C"]
+			id: "550000000000000E"
+			tasks: [{
+				id: "660000000000000E"
+				item: { components: { "ftbquests:missing_item": "tconstruct:seared_melter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["550000000000000C"]
+			id: "550000000000000F"
+			tasks: [{
+				id: "660000000000000F"
+				item: { components: { "ftbquests:missing_item": "tconstruct:seared_basin" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["550000000000000C"]
+			id: "5500000000000010"
+			tasks: [{
+				id: "6600000000000010"
+				item: { components: { "ftbquests:missing_item": "tconstruct:seared_faucet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"550000000000000E"
+				"550000000000000D"
+				"550000000000000F"
+				"5500000000000010"
+			]
+			id: "5500000000000011"
+			tasks: [{
+				id: "6600000000000011"
+				item: { count: 1, id: "minecraft:copper_ingot" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5500000000000011"]
+			id: "5500000000000012"
+			tasks: [{
+				id: "6600000000000012"
+				item: { count: 1, id: "create:andesite_alloy" }
+				type: "item"
+			}]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000000000011"]
+			id: "5500000000000013"
+			tasks: [{
+				advancement: "tconstruct:smeltery/structure"
+				criterion: ""
+				id: "5FE839D436FEDB90"
+				type: "advancement"
+			}]
+			x: 19.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5500000000000013"]
+			id: "5500000000000014"
+			tasks: [{
+				id: "6600000000000014"
+				item: { count: 1, id: "minecraft:iron_ingot" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5500000000000012"]
+			id: "5500000000000015"
+			tasks: [{
+				id: "6600000000000015"
+				item: { count: 1, id: "create:andesite_casing" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5500000000000012"]
+			id: "5500000000000016"
+			tasks: [{
+				id: "6600000000000016"
+				item: { count: 1, id: "create:water_wheel" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5500000000000015"
+				"5500000000000014"
+			]
+			id: "5500000000000017"
+			tasks: [{
+				id: "6600000000000017"
+				item: { count: 1, id: "create:mechanical_press" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5500000000000017"]
+			id: "5500000000000018"
+			tasks: [{
+				id: "6600000000000018"
+				item: { count: 1, id: "create:deployer" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5500000000000015"]
+			id: "5500000000000019"
+			tasks: [{
+				id: "6600000000000019"
+				item: { count: 1, id: "create:brass_ingot" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5500000000000018"
+				"5500000000000019"
+			]
+			id: "550000000000001A"
+			tasks: [{
+				id: "660000000000001A"
+				item: { count: 1, id: "kubejs:hardened_brass_sheet" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"550000000000001A"
+				"5500000000000015"
+			]
+			id: "550000000000001B"
+			tasks: [{
+				id: "660000000000001B"
+				item: { count: 1, id: "create:brass_casing" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["550000000000001B"]
+			id: "550000000000001C"
+			tasks: [{
+				id: "660000000000001C"
+				item: { count: 1, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			x: 30.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["550000000000001C"]
+			id: "550000000000001D"
+			tasks: [{
+				id: "660000000000001D"
+				item: { count: 1, id: "createaddition:alternator" }
+				type: "item"
+			}]
+			x: 29.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"550000000000001A"
+				"5500000000000023"
+			]
+			id: "550000000000001E"
+			tasks: [{
+				advancement: "immersiveengineering:main/mb_cokeoven"
+				criterion: ""
+				id: "06A6E13C9886A483"
+				type: "advancement"
+			}]
+			x: 33.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["550000000000001E"]
+			id: "550000000000001F"
+			tasks: [{
+				id: "660000000000001F"
+				item: { count: 1, id: "immersiveengineering:coke" }
+				type: "item"
+			}]
+			x: 35.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["550000000000001F"]
+			id: "5500000000000020"
+			tasks: [{
+				advancement: "immersiveengineering:main/mb_blastfurnace"
+				criterion: ""
+				id: "01952CFD28B89355"
+				type: "advancement"
+			}]
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5500000000000020"]
+			id: "5500000000000021"
+			tasks: [{
+				id: "6600000000000021"
+				item: { count: 1, id: "immersiveengineering:ingot_steel" }
+				type: "item"
+			}]
+			x: 38.0d
+			y: 2.0d
+		}
+		{
+			id: "5500000000000023"
+			tasks: [
+				{
+					id: "6600000000000023"
+					item: { count: 1, id: "minecraft:bricks" }
+					type: "item"
+				}
+				{
+					id: "6CCAC7EA23AB9AF4"
+					item: { count: 1, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+			]
+			x: 31.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["595917682FDB8C90"]
+			id: "5226B4F5AE892A0D"
+			tasks: [{
+				id: "7268DCB3525AAF0E"
+				item: { components: { "ftbquests:missing_item": "tconstruct:tinker_station" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5500000000000005"]
+			id: "595917682FDB8C90"
+			tasks: [{
+				id: "50FE7F0C772951D2"
+				item: { components: { "ftbquests:missing_item": "tconstruct:crafting_station" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5226B4F5AE892A0D"]
+			id: "036760A732D8F466"
+			tasks: [
+				{
+					id: "1A0701652A986DD4"
+					item: { components: { "ftbquests:missing_item": "tconstruct:pickaxe" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "018F6EC318CDA5C4"
+					item: { components: { "ftbquests:missing_item": "tconstruct:hand_axe" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -2.0d
+		}
+	]
+}
