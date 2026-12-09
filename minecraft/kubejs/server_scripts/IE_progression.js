@@ -248,4 +248,9 @@ ServerEvents.recipes(event => {
             id: 'immersiveengineering:radiator'
         }
     }).id('immersiveengineering:crafting/radiator')
+
+    event.smelting(Ingredient.of('#c:ingots/hop_graphite').first, Ingredient.of('#c:dusts/hop_graphite')).id('immersiveengineering:smelting/ingot_hop_graphite')
+    event.recipes.mekanism.crushing(Ingredient.of('#c:dusts/hop_graphite').first, Ingredient.of('#c:ingots/hop_graphite'))
+    event.recipes.enderio.sag_milling(Ingredient.of('#c:dusts/hop_graphite').first, Ingredient.of('#c:ingots/hop_graphite')).energy(2400).bonus(SagMillBonus.NONE)
+    
 })

@@ -38,4 +38,68 @@ ServerEvents.recipes(event =>{
         D: 'create:shaft',
         E: 'create:adjustable_chain_gearshift'
     }).id('create:crafting/kinetics/rotation_speed_controller')
+
+    event.shaped('create:gantry_carriage', [
+      ' A ',
+      ' B ',
+      'CDC'
+    ], {
+      A: 'minecraft:slime_ball',
+      B: '#minecraft:wooden_slabs',
+      C: 'create:andesite_casing',
+      D: 'create:cogwheel'
+    }).id('create:crafting/kinetics/gantry_carriage')
+
+    event.shaped('create:windmill_bearing', [
+      'ABA',
+      ' C ',
+      ' D '
+    ], {
+      A: 'minecraft:slime_ball',
+      B: '#minecraft:wooden_slabs',
+      C: '#c:stones',
+      D: 'create:shaft'
+    }).id('create:crafting/kinetics/windmill_bearing')
+
+    event.shaped('create:mechanical_bearing', [
+      'ABA',
+      ' C ',
+      ' D '
+    ], {
+      A: 'minecraft:slime_ball',
+      B: 'immersiveengineering:slab_sheetmetal_steel',
+      C: 'create:andesite_casing',
+      D: 'create:shaft'
+    }).id('create:crafting/kinetics/mechanical_bearing')
+    
+    event.shaped('create:clockwork_bearing', [
+      'ABC',
+      ' D ',
+      ' E '
+    ], {
+      A: 'create:electron_tube',
+      B: '#minecraft:wooden_slabs',
+      C: 'minecraft:slime_ball',
+      D: 'create:brass_casing',
+      E: 'create:shaft'
+    }).id('create:crafting/kinetics/clockwork_bearing')
+
+    event.shaped('create:cart_assembler', [
+      'ABA',
+      'CDC',
+      'DED'
+    ], {
+      A: 'kubejs:simple_redstone_alloy_ingot',
+      B: 'minecraft:slime_ball',
+      C: 'create:andesite_alloy',
+      D: 'immersiveengineering:slab_sheetmetal_steel',
+      E: '#minecraft:logs'
+    }).id('create:crafting/kinetics/cart_assembler')
+
+    event.recipes.create.crushing([
+      Item.of('minecraft:gold_nugget', 9), 
+      CreateItem.of('create:experience_nugget', 0.25), 
+      CreateItem.of('minecraft:blackstone', 0.1)], 
+      'minecraft:gilded_blackstone'
+    ).id('create:crushing/gilded_blackstone')
 })

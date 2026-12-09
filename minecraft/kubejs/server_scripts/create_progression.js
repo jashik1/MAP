@@ -214,4 +214,24 @@ ServerEvents.recipes(event => {
     C: 'create:brass_casing',
     D: 'create:shaft'
   }).id('create:crafting/kinetics/mechanical_drill')
+
+  event.shaped('create:item_vault', [
+    'ABA',
+    'BCB',
+    'ABA'
+  ], {
+    A: '#c:dyes/blue',
+    B: '#c:plates/iron',
+    C: 'minecraft:barrel'
+  }).id('create:crafting/kinetics/item_vault')
+
+  event.shaped('create:turntable', [
+    'A',
+    'B',
+    'C'
+  ], {
+    A: 'create:andesite_alloy',
+    B: '#minecraft:wooden_slabs',
+    C: 'create:shaft'
+  }).id('create:crafting/kinetics/turntable')
 })

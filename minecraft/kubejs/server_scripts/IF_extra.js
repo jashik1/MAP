@@ -25,6 +25,10 @@ ServerEvents.recipes(event => {
         F: 'minecraft:dispenser'
     }).id('industrialforegoing:fluid_placer')
 
+    event.replaceInput('industrialforegoing:water_condensator', 'minecraft:redstone', 'immersiveengineering:fluid_pump')
+    event.replaceInput('industrialforegoing:water_condensator', '#c:gears/iron', 'kubejs:simple_redstone_alloy_ingot')
+    event.replaceInput('industrialforegoing:water_condensator', 'minecraft:piston', '#c:plates/steel')
+
     event.shaped('industrialforegoing:resourceful_furnace', [
         'ABA',
         'BCB',
