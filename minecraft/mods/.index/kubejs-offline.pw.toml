@@ -1,0 +1,30 @@
+filename = 'kubejsoffline-neoforge-1.21-5.2.3.jar'
+name = 'KubeJS Offline Documentation'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'KubeJS Offline NeoForge 1.21-5.2.3'
+
+[download]
+hash = '17494e580a1fd11257149b7160d59d6ffae69917'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8371073
+project-id = 641627
+
+[[x-prismlauncher-dependencies]]
+addonId = '419699'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '416294'
+type = 'REQUIRED'

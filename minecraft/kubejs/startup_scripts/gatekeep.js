@@ -30,6 +30,7 @@ StartupEvents.registry('block', event => {
     .resistance(6)
     .requiresTool(true)
     .tagBlock('minecraft:needs_wooden_tool')
+    .fullBlock(false)
     .texture('kubejs:block/millstone_gear')
-    .model('kubejs:block/millstone_gear')
+    .parentModel('millstone_gear')
 })
