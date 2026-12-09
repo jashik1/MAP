@@ -16,8 +16,8 @@
 				item: { count: 1, id: "kubejs:pebble" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.5d
+			x: -1.0d
+			y: 1.0d
 		}
 		{
 			id: "5500000000000002"
@@ -26,8 +26,8 @@
 				item: { count: 1, id: "minecraft:flint" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -1.5d
+			x: -1.0d
+			y: -1.0d
 		}
 		{
 			id: "5500000000000003"
@@ -36,7 +36,7 @@
 				item: { count: 1, id: "minecraft:stick" }
 				type: "item"
 			}]
-			x: 2.0d
+			x: 0.0d
 			y: 0.0d
 		}
 		{
@@ -47,7 +47,7 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:pattern" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 4.0d
+			x: 2.5d
 			y: 0.0d
 		}
 		{
@@ -58,8 +58,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:part_builder" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: -2.0d
+			x: 2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["595917682FDB8C90"]
@@ -69,8 +69,8 @@
 				item: { count: 1, id: "minecraft:campfire" }
 				type: "item"
 			}]
-			x: 9.0d
-			y: 3.5d
+			x: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["595917682FDB8C90"]
@@ -80,8 +80,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:grout" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 9.5d
-			y: 1.5d
+			x: -7.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -94,8 +94,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:seared_brick" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 2.0d
+			x: -7.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["550000000000000C"]
@@ -105,8 +105,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:seared_heater" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 2.5d
+			x: -6.0d
+			y: -3.5d
 		}
 		{
 			dependencies: ["550000000000000C"]
@@ -116,8 +116,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:seared_melter" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 15.0d
-			y: 4.0d
+			x: -7.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["550000000000000C"]
@@ -127,8 +127,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:seared_basin" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: 1.0d
+			x: -2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["550000000000000C"]
@@ -138,8 +138,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:seared_faucet" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 14.5d
-			y: -0.5d
+			x: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -154,8 +154,8 @@
 				item: { count: 1, id: "minecraft:copper_ingot" }
 				type: "item"
 			}]
-			x: 17.5d
-			y: 1.5d
+			x: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5500000000000011"]
@@ -165,8 +165,8 @@
 				item: { count: 1, id: "create:andesite_alloy" }
 				type: "item"
 			}]
-			x: 19.0d
-			y: 0.0d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5500000000000011"]
@@ -177,8 +177,8 @@
 				id: "5FE839D436FEDB90"
 				type: "advancement"
 			}]
-			x: 19.5d
-			y: 2.5d
+			x: -2.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["5500000000000013"]
@@ -188,8 +188,8 @@
 				item: { count: 1, id: "minecraft:iron_ingot" }
 				type: "item"
 			}]
-			x: 22.5d
-			y: 3.0d
+			x: 2.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["5500000000000012"]
@@ -199,8 +199,8 @@
 				item: { count: 1, id: "create:andesite_casing" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 0.5d
+			x: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["5500000000000012"]
@@ -210,8 +210,8 @@
 				item: { count: 1, id: "create:water_wheel" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: -1.5d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -224,8 +224,8 @@
 				item: { count: 1, id: "create:mechanical_press" }
 				type: "item"
 			}]
-			x: 25.5d
-			y: 2.5d
+			x: 5.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["5500000000000017"]
@@ -235,8 +235,8 @@
 				item: { count: 1, id: "create:deployer" }
 				type: "item"
 			}]
-			x: 28.5d
-			y: 3.0d
+			x: 6.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["5500000000000015"]
@@ -246,8 +246,8 @@
 				item: { count: 1, id: "create:brass_ingot" }
 				type: "item"
 			}]
-			x: 26.5d
-			y: 1.0d
+			x: 5.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -260,8 +260,8 @@
 				item: { count: 1, id: "kubejs:hardened_brass_sheet" }
 				type: "item"
 			}]
-			x: 30.0d
-			y: 1.0d
+			x: 5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -274,8 +274,8 @@
 				item: { count: 1, id: "create:brass_casing" }
 				type: "item"
 			}]
-			x: 27.0d
-			y: -1.0d
+			x: 9.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["550000000000001B"]
@@ -285,8 +285,8 @@
 				item: { count: 1, id: "create:mechanical_crafter" }
 				type: "item"
 			}]
-			x: 30.0d
-			y: -1.5d
+			x: 9.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["550000000000001C"]
@@ -296,8 +296,8 @@
 				item: { count: 1, id: "createaddition:alternator" }
 				type: "item"
 			}]
-			x: 29.0d
-			y: -3.5d
+			x: 9.5d
+			y: 0.0d
 		}
 		{
 			dependencies: [
@@ -311,8 +311,8 @@
 				id: "06A6E13C9886A483"
 				type: "advancement"
 			}]
-			x: 33.0d
-			y: 0.5d
+			x: 5.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["550000000000001E"]
@@ -322,8 +322,8 @@
 				item: { count: 1, id: "immersiveengineering:coke" }
 				type: "item"
 			}]
-			x: 35.0d
-			y: 2.5d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["550000000000001F"]
@@ -334,8 +334,8 @@
 				id: "01952CFD28B89355"
 				type: "advancement"
 			}]
-			x: 36.0d
-			y: 0.0d
+			x: -1.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["5500000000000020"]
@@ -345,8 +345,8 @@
 				item: { count: 1, id: "immersiveengineering:ingot_steel" }
 				type: "item"
 			}]
-			x: 38.0d
-			y: 2.0d
+			x: -6.5d
+			y: 7.5d
 		}
 		{
 			id: "5500000000000023"
@@ -362,8 +362,8 @@
 					type: "item"
 				}
 			]
-			x: 31.5d
-			y: 3.0d
+			x: 7.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["595917682FDB8C90"]
@@ -373,8 +373,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:tinker_station" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -0.5d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5500000000000005"]
@@ -384,8 +384,8 @@
 				item: { components: { "ftbquests:missing_item": "tconstruct:crafting_station" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 1.5d
+			x: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5226B4F5AE892A0D"]
@@ -402,8 +402,201 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.0d
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			icon: {
+				id: "immersiveengineering:metal_press"
+			}
+			id: "4F4EEFBAC87420A8"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_metalpress"
+				criterion: ""
+				id: "3F7D658CFB56DCA1"
+				type: "advancement"
+			}]
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			icon: {
+				id: "immersiveengineering:crusher"
+			}
+			id: "175E533097D41A2B"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_crusher"
+				criterion: ""
+				id: "3504FEA9A5FD68FD"
+				type: "advancement"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			icon: {
+				id: "immersiveengineering:squeezer"
+			}
+			id: "67178395AD424230"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_squeezer"
+				criterion: ""
+				id: "23A226DECEDB71F0"
+				type: "advancement"
+			}]
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			icon: {
+				id: "immersiveengineering:diesel_generator"
+			}
+			id: "268961E2A0DCBBF8"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_dieselgen"
+				criterion: ""
+				id: "7C941DBB13605472"
+				type: "advancement"
+			}]
+			x: -10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			icon: {
+				id: "immersiveengineering:arc_furnace"
+			}
+			id: "31580D36E8D852C5"
+			tasks: [{
+				advancement: "immersiveengineering:multiblocks/mb_arcfurnace"
+				criterion: ""
+				id: "0C73A34810CECE6F"
+				type: "advancement"
+			}]
+			x: -10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			icon: {
+				id: "immersiveengineering:plate_duroplast"
+			}
+			id: "451D4852BC37FEAF"
+			tasks: [
+				{
+					count: 2L
+					id: "7D88A59BF6A94FDF"
+					item: { count: 1, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4FB8E82FBA4CD8F9"
+					item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+					type: "item"
+				}
+				{
+					id: "54874257058B4EEA"
+					item: { count: 1, id: "immersiveengineering:plate_duroplast" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6248197E43716531"
+					item: { count: 1, id: "immersiveengineering:ingot_electrum" }
+					type: "item"
+				}
+			]
+			x: -9.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["31580D36E8D852C5"]
+			icon: {
+				id: "industrialforegoing:machine_frame_pity"
+			}
+			id: "45A2C80C3BE3D832"
+			tasks: [{
+				id: "4BE5CF6A8B06269C"
+				item: { count: 1, id: "industrialforegoing:machine_frame_pity" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["45A2C80C3BE3D832"]
+			icon: {
+				id: "industrialforegoing:fluid_extractor"
+			}
+			id: "00940208AEBF96CF"
+			tasks: [{
+				id: "07AE5300FCE65C74"
+				item: { count: 1, id: "industrialforegoing:fluid_extractor" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["00940208AEBF96CF"]
+			icon: {
+				id: "industrialforegoing:latex_processing_unit"
+			}
+			id: "028815B33962CC70"
+			tasks: [{
+				id: "18F34F87F1E8DDA3"
+				item: { count: 1, id: "industrialforegoing:latex_processing_unit" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["028815B33962CC70"]
+			icon: {
+				id: "industrialforegoing:dryrubber"
+			}
+			id: "779231C7F5D543C2"
+			tasks: [{
+				id: "5AD7E596911D41C3"
+				item: { count: 1, id: "industrialforegoing:dryrubber" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["779231C7F5D543C2"]
+			icon: {
+				id: "industrialforegoing:plastic"
+			}
+			id: "6E9439F4F7515987"
+			tasks: [{
+				id: "6B8C6FA75678B1CD"
+				item: { count: 1, id: "industrialforegoing:plastic" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6E9439F4F7515987"]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "1F275E71354EEEA5"
+			tasks: [{
+				id: "6A3D460F68526F17"
+				item: { count: 1, id: "mekanism:steel_casing" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -9.5d
 		}
 	]
 }

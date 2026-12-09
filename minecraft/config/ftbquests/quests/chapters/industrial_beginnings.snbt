@@ -1,0 +1,388 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "industrial_beginnings"
+	group: ""
+	icon: {
+		id: "mekanism:metallurgic_infuser"
+	}
+	id: "5AD2010B4B0DE173"
+	images: [ ]
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1F275E71354EEEA5"]
+			id: "064BE6E5F9F4267F"
+			tasks: [{
+				id: "2F605ED2BF211985"
+				item: { count: 1, id: "mekanism:metallurgic_infuser" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["064BE6E5F9F4267F"]
+			id: "65F58DF566EBF7BC"
+			tasks: [
+				{
+					id: "385A0A1EE4309F23"
+					item: { count: 1, id: "mekanism:alloy_infused" }
+					type: "item"
+				}
+				{
+					id: "6A980C326677FC1E"
+					item: { count: 1, id: "mekanism:basic_control_circuit" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["65F58DF566EBF7BC"]
+			id: "5791B3A8E9EFB865"
+			tasks: [{
+				id: "46F7DE7FFB69BD05"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["65F58DF566EBF7BC"]
+			id: "1A8F33B571815B59"
+			tasks: [{
+				id: "38A73509A95B6A65"
+				item: { count: 1, id: "mekanism:crusher" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["65F58DF566EBF7BC"]
+			id: "5DECA74D2DCD20A9"
+			tasks: [{
+				id: "15DEE952C5E59F9B"
+				item: { count: 1, id: "mekanism:energized_smelter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["65F58DF566EBF7BC"]
+			id: "07E79947B3E5D7CE"
+			tasks: [{
+				id: "24A48B860E6E828A"
+				item: { count: 1, id: "mekanism:energy_tablet" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["07E79947B3E5D7CE"]
+			id: "2E8E675371954CFE"
+			tasks: [{
+				id: "47895C917F04A8AB"
+				item: { count: 1, id: "mekanism:basic_energy_cube" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"30B36E1BEE788CDA"
+				"16D3956EA51A619E"
+			]
+			id: "6FFD39D77056FA61"
+			tasks: [
+				{
+					id: "4EDAC0DF065D30E3"
+					item: { count: 1, id: "industrialforegoing:fluid_collector" }
+					type: "item"
+				}
+				{
+					id: "3BBE5CA9A46D9AF9"
+					item: { count: 1, id: "industrialforegoing:fluid_placer" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["768C661B3201C699"]
+			id: "19AF2F3E75552803"
+			tasks: [{
+				id: "7835546EA0BB697F"
+				item: { count: 1, id: "industrialforegoing:resourceful_furnace" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["768C661B3201C699"]
+			id: "14C70915444E4179"
+			tasks: [{
+				id: "44840B577CA13A22"
+				item: { count: 1, id: "industrialforegoing:dye_mixer" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6A6F45E6AC9FB529"
+				"34C1E17281915DF1"
+				"1588711030DAC83B"
+			]
+			id: "1A731ED2B75D84C3"
+			tasks: [{
+				id: "705F7FCE4C5EF5EE"
+				item: { count: 1, id: "industrialforegoing:dissolution_chamber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6E9439F4F7515987"]
+			id: "30B36E1BEE788CDA"
+			tasks: [{
+				id: "6F8E60A2284675B0"
+				item: { count: 1, id: "industrialforegoing:iron_gear" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["6E9439F4F7515987"]
+			id: "768C661B3201C699"
+			tasks: [{
+				id: "6B75FE7363648B7D"
+				item: { count: 1, id: "industrialforegoing:gold_gear" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6E9439F4F7515987"]
+			id: "6A6F45E6AC9FB529"
+			tasks: [{
+				id: "2D306C657350204C"
+				item: { count: 1, id: "industrialforegoing:diamond_gear" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E9439F4F7515987"]
+			id: "16D3956EA51A619E"
+			tasks: [{
+				id: "1C1FEA6B9D473115"
+				item: { count: 1, id: "kubejs:simple_redstone_alloy_ingot" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			id: "21C6410AAB626456"
+			tasks: [{
+				id: "2157DF31E15D3427"
+				item: { count: 1, id: "immersiveengineering:plate_steel" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["21C6410AAB626456"]
+			id: "448F4B9C1DEAB360"
+			tasks: [
+				{
+					id: "2418A7EFEAEA1A07"
+					item: { count: 1, id: "immersiveengineering:sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					id: "67535CDB6F5A2D83"
+					item: { count: 1, id: "immersiveengineering:component_steel" }
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["448F4B9C1DEAB360"]
+			id: "34C1E17281915DF1"
+			tasks: [{
+				id: "56A2349574F57B1C"
+				item: { count: 1, id: "immersiveengineering:heavy_engineering" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6E9439F4F7515987"]
+			id: "2C753716DA24E4D3"
+			tasks: [
+				{
+					id: "54BC9A0880C13EA7"
+					item: { count: 1, id: "immersiveengineering:craftingtable" }
+					type: "item"
+				}
+				{
+					id: "2D0E850E9C838079"
+					item: { components: { "immersiveengineering:blueprint": "components" }, count: 1, id: "immersiveengineering:blueprint" }
+					match_components: "fuzzy"
+					type: "item"
+				}
+			]
+			x: -11.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2C753716DA24E4D3"]
+			id: "1588711030DAC83B"
+			tasks: [{
+				id: "6FB311AB50BACEAC"
+				item: { count: 1, id: "immersiveengineering:component_electronic_adv" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["65F58DF566EBF7BC"]
+			id: "59295C7217DF4E43"
+			tasks: [{
+				id: "773820EFCDE8F13E"
+				item: { count: 1, id: "mekanism:advanced_control_circuit" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"59295C7217DF4E43"
+				"5791B3A8E9EFB865"
+			]
+			id: "2E99BC18AB8D32AC"
+			tasks: [{
+				id: "73A9D8176A291104"
+				item: { count: 1, id: "mekanism:purification_chamber" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["59295C7217DF4E43"]
+			id: "57822E192F11B7C7"
+			tasks: [{
+				id: "7B14FF805D70CD66"
+				item: { count: 1, id: "mekanism:osmium_compressor" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["30B36E1BEE788CDA"]
+			id: "53C7623081351FBE"
+			tasks: [{
+				id: "5FF7798A7D4762B6"
+				item: { count: 1, id: "industrialforegoing:plant_sower" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5500000000000021"]
+			id: "4548B27361F9B83F"
+			tasks: [{
+				id: "082753E2F8C3750A"
+				item: { count: 1, id: "minecraft:nether_brick" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"1A731ED2B75D84C3"
+				"4548B27361F9B83F"
+			]
+			id: "3F4F060FB6AE903E"
+			tasks: [{
+				id: "00D5E3EA8A075742"
+				item: { count: 1, id: "industrialforegoing:machine_frame_simple" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3F4F060FB6AE903E"]
+			id: "60C49285F03212AD"
+			tasks: [{
+				id: "28AA1F742E59F871"
+				item: { count: 1, id: "industrialforegoing:marine_fisher" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3F4F060FB6AE903E"]
+			id: "0B9F24E1F958C88F"
+			tasks: [{
+				id: "0181745975914E55"
+				item: { count: 1, id: "industrialforegoing:plant_fertilizer" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3F4F060FB6AE903E"]
+			id: "7EE8FA174E1C12D8"
+			tasks: [{
+				id: "0A27A69F0E979C92"
+				item: { count: 1, id: "industrialforegoing:fermentation_station" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3F4F060FB6AE903E"]
+			id: "256B8E55408F7930"
+			tasks: [{
+				id: "2040A735E822BD9F"
+				item: { count: 1, id: "industrialforegoing:mycelial_furnace" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+	]
+}
