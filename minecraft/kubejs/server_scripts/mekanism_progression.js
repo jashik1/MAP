@@ -50,7 +50,7 @@ ServerEvents.recipes(event => {
         'CDC'
     ], {
         A: 'immersiveengineering:steel_scaffolding_standard',
-        B: 'mekanism:hdpe_stick',
+        B: '#c:fences/plastic',
         C: 'immersiveengineering:light_engineering',
         D: 'immersiveengineering:steel_fence'
     }).id('immersiveengineering:crafting/sample_drill')

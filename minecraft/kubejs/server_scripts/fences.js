@@ -15,6 +15,16 @@ wood_types.forEach(fence => {
       B: 'minecraft:stick'
     }).id(`${fence}_fence`)
   })
+  const meka_colors = ['white', 'light_gray', 'gray','black','brown','red','orange','yellow','lime','green','cyan','light_blue','blue','purple','magenta','pink', 'dark_red', 'aqua']
+  meka_colors.forEach(color => {
+    event.shaped(`mekanismadditions:${color}_plastic_fence`, [
+      'ABA',
+      'ABA'
+    ], {
+      A: `mekanismadditions:${color}_plastic`,
+      B: 'mekanism:hdpe_stick'
+    }).id(`mekanismadditions:plastic/fence/${color}`)
+  })
   event.shaped(Item.of('minecraft:nether_brick_fence', 2), [
     'ABA',
     'ABA'
